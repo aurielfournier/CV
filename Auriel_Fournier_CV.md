@@ -32,20 +32,25 @@ Dr. Mark Woodrey and Dr. Jim Lyons, Supervisors
 **Bachelor of Science in Wildlife Ecology and Management** - Minor *Remote Sensing*  
 2011 **Michigan Technological University** Houghton, MI - Magna Cum Laude
 
-# __Professional Leadership__
+# __Professional Service__
 
 **President** Wilson Ornithological Society 2025-Present
 
-**Science Team Co-Chair** Upper Mississippi River Great Lakes Joint Venture
+**Science Team Co-Chair** Upper Mississippi River Great Lakes Joint Venture 2024-Present
 
 
 # __Peer-Reviewed Publications__  
 
-63 peer reviewed publications, 21 student led, 21 first author
+64 peer reviewed publications, 21 student led, 21 first author
 
 `#` graduate student 
 
 `##` undergraduate student    
+
+
+2027
+
+Holiman, H `#`, Keever, A, **Fournier, AMV,** Blake-Bradshaw, AG, Hanni, DJ, Cohen, BS. 2027. [*Integrating passive acoustic monitoring and point counts to assess occupancy of secretive marsh birds in Tennessee*](https://github.com/aurielfournier/aurielfournier.github.io/blob/master/_pdfs/Holiman%20et%20al.%20Fournier%202026%20J%20Wildl%20Manag%20-%202026%20-%20Holiman%20-%20Integrating%20passive%20acoustic%20monitoring%20and%20point%20counts%20to%20assess%20occupancy%20of%20secretive.pdf) **Journal of Wildlife Management** 91:e70299 doi:10.1002/jwmg.70299  
 
 2026
 
@@ -61,8 +66,6 @@ Fuller, JL, Michel, NL, Grimm, KE, Dayer, AA, Adams, EM, Darrah, AJ, **Fournier,
 
 Novobilsky, J `#`, Roberts, CP, McCallie, J, Rowe, K, **Fournier, AMV** 2026 [*Migratory behavior of King Rails in southeast Arkansas*](https://ace-eco.org/vol21/iss2/art9/) **Avian Conservation and Ecology** 21:10.5751/ACE-03134-210209
 
-Holiman, H `#`, Keever, A, **Fournier, AMV,** Blake-Bradshaw, AG, Hanni, DJ, Cohen, BS. 2026. [*Integrating passive acoustic monitoring and point counts to assess occupancy of secretive marsh birds in Tennessee*](https://github.com/aurielfournier/aurielfournier.github.io/blob/master/_pdfs/Holiman%20et%20al.%20Fournier%202026%20J%20Wildl%20Manag%20-%202026%20-%20Holiman%20-%20Integrating%20passive%20acoustic%20monitoring%20and%20point%20counts%20to%20assess%20occupancy%20of%20secretive.pdf) **Journal of Wildlife Management** doi:10.1002/jwmg.70299  
-
 Bradshaw, TM, Beilke, EA, Blake‐Bradshaw, AG, Osborn, JM, Hagy, HM, Lancaster, JD, Williams, M, **Fournier, AMV.** 2026. [*True metabolizable energy of moist‐soil seeds among dabbling duck species*](https://github.com/aurielfournier/aurielfournier.github.io/blob/master/_pdfs/Bradshaw%20et%20al.%202026%20WSB%20-%20TME.pdf) **Wildlife Society Bulletin** e70072. 10.1002/wsb.70072
   
 
@@ -71,6 +74,8 @@ Beilke, EA, Adams, P, Butler, MJ, Conway, WC, Cox, JA, Johnson, EI, Levy, HE, Lu
 Halligan, SL `#`, Schummer, ML, **Fournier, AMV,** Kraemer, J, Kaminski, M, Davis, JB, Downs, CJ, Lavretsky, P. 2026. [*Comparisons of Food Intake Rate Between Wild and Game-farm Mallards from North America*](https://github.com/aurielfournier/aurielfournier.github.io/blob/master/_pdfs/Halligan%20et%20al%20Fournier%202026%20Ecology%20and%20Evolution%20-%202026%20-%20Halligan%20-%20Comparisons%20of%20Food%20Intake%20Rate%20Between%20Wild%20and%20Game%E2%80%90Farm%20Mallards%20From%20North.pdf) **Ecology and Evolution** 16:e74646 doi: 10.1002/ece3.74646
 
 Novobilsky, J `#`, Roberts, CP, Rowe, K, **Fournier, AMV.** Accepted. *Vegetation structure characteristics influencing King Rail (Rallus elegans) nest site microhabitat selection in southeastern Arkansas* **Waterbirds**
+
+Kross, CS, Yetter, AP, Gilbert, AD, Osborn, JM, Hine, CS, Lancaster, JD, Klimas, ST, Hagy, HM, **Fournier, AMV,** Accepted *Movement, habitat-use, and survival of spring migrating dabbling ducks in the Illinois River Valley, USA* Journal of Wildlife Management
 
 2025 
 
@@ -857,15 +862,18 @@ Kitaif, C. `##`, Holiman, H. `##`, **Fournier, AMV,** Iglay, RB, Woodrey, MS. 20
 --->
 
 2025-Present **Co-Chair** Webless Committee - Mississippi Flyway Game Bird Technical Section  
-2025-Present **Co-Chair** Research Committee - Mississippi Flyway Game Bird Technical Section  
+2025-Present **Co-Chair** Research Committee - Mississippi Flyway Game Bird Technical Section    
+2024-Present **Member** North American Waterfowl Professional Education Plan team   
+2023-Present **Member** Midwest Marshbird Partnership Steering Committee & Science Team      
+2021-Present **Member** Lower Mississippi Valley Joint Venture Waterbird Committee    
 2019-Present **Subject Editor** Avian Conservation & Ecology    
-2017-Present **Gulf of Mexico Avian Monitoring Network (GoMAMN) Coordination Committee**      
+2017-Present **Member** Gulf of Mexico Avian Monitoring Network (GoMAMN) Coordination Committee      
 2023-2025 **Past Chair** Gulf of Mexico Avian Monitoring Network        
 2023-2025 **First Vice President** Wilson Ornithological Society     
-2024 - **Leadership Institute Mentor** The Wildlife Society    
-2024 - **Ask a Decision Analyst Session Coach** The Wildlife Society    
-2024 - **Student Travel Award Chair** 9th North American Duck Symposium  
-2024 - **Student Presentation Judge Chair** 9th North American Duck Symposium  
+2024 **Leadership Institute Mentor** The Wildlife Society    
+2024 **Ask a Decision Analyst Session Coach** The Wildlife Society    
+2024 **Student Travel Award Chair** 9th North American Duck Symposium  
+2024 **Student Presentation Judge Chair** 9th North American Duck Symposium  
 2023-2024 **Scientific Program Committee** 9th North American Duck Symposium  
 2021-2024 **Associate Editor** Wilson Journal of Ornithology  
 2019-2024 **Subject Editor** Illinois Natural History Survey Bulletin  
